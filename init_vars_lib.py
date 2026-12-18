@@ -99,21 +99,21 @@ player_dead_rect = player_dead.get_rect(center = (400, 400))
 
 #                           Fonts
 # Text Font - Rectangle: Surface's Rectangle to get specific angle of surface
-text = pygame.font.Font(game_folder/"font/Pixeltype.ttf", 50)
+text = pygame.font.Font(game_folder/"fonts/Pixeltype.ttf", 50)
 text_surf = text.render("Press anything", False, '#FFC6E1')
 text_rect = text_surf.get_rect(center = (400, 350))
 
 # Fps Font
-fps = pygame.font.Font(game_folder/"font/Pixeltype.ttf", 25)
+fps = pygame.font.Font(game_folder/"fonts/Pixeltype.ttf", 25)
 fps_surf = fps.render('0', False, 'Black')
 
 # Score Font
-score = pygame.font.Font(game_folder/"font/Pixeltype.ttf", 50)
+score = pygame.font.Font(game_folder/"fonts/Pixeltype.ttf", 50)
 score_surf = score.render('0', False, 'Black')
 
 # Game Over Font
-game_over = pygame.font.Font(game_folder/"font/Pixeltype.ttf", 100)
-game_over_stats = pygame.font.Font(game_folder/"font/Pixeltype.ttf", 30)
+game_over = pygame.font.Font(game_folder/"fonts/Pixeltype.ttf", 100)
+game_over_stats = pygame.font.Font(game_folder/"fonts/Pixeltype.ttf", 30)
 
 #                   Dictionaries (Menu - Game)
 surf_menu_dict = {player_menu : player_menu_rect, hi_surf : hi_rect, text_surf : text_rect}
