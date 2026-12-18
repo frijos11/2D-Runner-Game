@@ -59,7 +59,7 @@ enemies_passed = [] # If enemy is jumped
 
 #                       Surfaces - Rectangles
 # Hi Image
-hi_surf = pygame.transform.scale(pygame.image.load(game_folder/"graphics/Text/hi.png").convert_alpha(), (130, 130))
+hi_surf = pygame.transform.scale(pygame.image.load(game_folder/"graphics/Text/Hi.png").convert_alpha(), (130, 130))
 hi_rect = hi_surf.get_rect(center = (460, 70))
 
 # Ground - Sky Image
